@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="container">
+    <h2 class="section-title">Meet Our Photographers</h2>
+    <p style="text-align: center;">Browse our talented team and find the perfect match for your needs.</p>
+    
+    <div class="grid">
+        <div class="profile-card">
+            <img src="{{ url_for('static', filename='images/sarah.jpg') }}" class="profile-img">
+            <h3>Sarah Johnson</h3>
+            <p><strong>Wedding & Event Specialist</strong></p>
+            <div class="rating">★★★★★ (4.9/5)</div>
+            <p>Specializing in romantic and elegant styles for your special day.</p>
+            <a href="/booking?photographer=Sarah+Johnson" class="btn-main">Book Sarah</a>
+        </div>
+
+        <div class="profile-card">
+            <img src="{{ url_for('static', filename='images/mike.jpg') }}" class="profile-img">
+            <h3>Mike Chen</h3>
+            <p><strong>Portrait & Fashion</strong></p>
+            <div class="rating">★★★★☆ (4.5/5)</div>
+            <p>Expert in creating stunning individual portraits with perfect lighting.</p>
+            <a href="/booking?photographer=Mike+Chen" class="btn-main">Book Mike</a>
+        </div>
+
+        <div class="profile-card">
+            <img src="{{ url_for('static', filename='images/emma.jpg') }}" class="profile-img">
+            <h3>Emma Wilson</h3>
+            <p><strong>Commercial & Editorial</strong></p>
+            <div class="rating">★★★★★ (4.8/5)</div>
+            <p>Worked with Fortune 500 companies to elevate brand identity.</p>
+            <a href="/booking?photographer=Emma+Wilson" class="btn-main">Book Emma</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

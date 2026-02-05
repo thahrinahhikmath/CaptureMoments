@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="form-section">
+    <div class="form-container">
+        <h2 style="color: #27ae60;">CaptureMoments</h2>
+        <h3>Create New Account</h3>
+        <form action="/signup" method="POST">
+            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="password" name="password" 
+       placeholder="Password" 
+       minlength="8" 
+       pattern="(?=.*\d).{8,}" 
+       title="Minimum 8 characters with at least one number" 
+       required>
+            
+            <button type="submit" class="btn-main" style="width: 100%; border: none;">Create Account</button>
+        </form>
+        <p>Already have an account? <a href="{{ url_for('login') }}">Sign In</a></p>
+    </div>
+</section>
+{% endblock %}

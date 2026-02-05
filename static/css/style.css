@@ -1,0 +1,203 @@
+/* --- GLOBAL STYLES --- */
+:root {
+    --primary-orange: #d35400;
+    --dark-blue: #2c3e50;
+    --light-gray: #f4f4f4;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: var(--light-gray);
+}
+
+/* --- NAVIGATION --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--dark-blue);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-blue);
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-orange);
+}
+/* THE FIX: Increased Brand Size */
+.main-logo-top {
+    font-size: 3.8rem; /* Increased size significantly */
+    font-weight: 900; /* Extra thick weight */
+    color: var(--white); 
+    text-transform: uppercase;
+    letter-spacing: 12px; /* Luxury wide spacing */
+    background: transparent;
+}
+/* --- HERO & LANDING PAGE (Index/Home) --- */
+.hero-bg {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('../images/photographer_bg.jpg'); /* Correct relative path */
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    flex-direction: column; /* Ensures text stays centered vertically */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-text h1 {
+    font-size: 3.0rem;
+    margin-bottom: 10px;
+}
+
+.btn-main {
+    background-color: var(--primary-orange);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    display: inline-block;
+    margin-top: 20px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-main:hover {
+    background-color: #a04000;
+    transform: scale(1.05);
+}
+
+/* --- FORMS (Signup/Login/Booking) --- */
+.form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.form-container h2 { color: #27ae60; margin-bottom: 5px; } /* Green 'CaptureMoments' text [cite: 1229] */
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* --- SERVICES & PACKAGES --- */
+.container { padding: 50px 8%; }
+
+.section-title { text-align: center; margin-bottom: 40px; font-size: 2rem; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.card img { width: 100%; height: 200px; object-fit: cover; }
+
+.price { color: var(--primary-orange); font-weight: bold; font-size: 1.3rem; }
+
+.features {
+    list-style: none;
+    padding: 0 20px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.features li::before { content: "✓ "; color: #27ae60; }
+
+/* --- PHOTOGRAPHERS PAGE --- */
+.profile-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid var(--primary-orange);
+}
+
+.rating { color: #f1c40f; margin: 10px 0; }
+
+/* --- SUCCESS PAGE --- */
+.success-box {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.success-box i { color: #27ae60; font-size: 4rem; }
+footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 20px; /* More padding for a premium look */
+    width: 100%;
+    margin-top: auto; /* Always stays at bottom */
+    box-sizing: border-box;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 1rem;
+    opacity: 0.9;
+}

@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="container">
+    <h1 class="section-title">About Us</h1>
+    
+    <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+        
+        <div style="text-align: left;">
+            <div style="margin-bottom: 40px;">
+                <h3 style="color: var(--dark-blue); border-left: 4px solid var(--primary-orange); padding-left: 15px;">Our Mission</h3>
+                <p style="font-size: 1.1rem; color: #555; margin-top: 15px;">
+                    We connect clients with exceptional photographers to create timeless memories through authentic, high-quality imagery.
+                </p>
+            </div>
+
+            <div class="card" style="padding: 20px; margin-bottom: 20px; text-align: left; display: flex; align-items: center; gap: 15px;">
+                <span style="font-size: 1.5rem;">📷</span>
+                <div>
+                    <h4 style="margin: 0; color: var(--dark-blue);">Professional Excellence</h4>
+                    <p style="margin: 5px 0 0; font-size: 0.9rem;">Vetted photographers with proven expertise and top-tier equipment.</p>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 20px; margin-bottom: 20px; text-align: left; display: flex; align-items: center; gap: 15px;">
+                <span style="font-size: 1.5rem;">❤️</span>
+                <div>
+                    <h4 style="margin: 0; color: var(--dark-blue);">Personalized Service</h4>
+                    <p style="margin: 5px 0 0; font-size: 0.9rem;">Tailored photography experiences that reflect your unique style.</p>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 20px; text-align: left; display: flex; align-items: center; gap: 15px;">
+                <span style="font-size: 1.5rem;">🏆</span>
+                <div>
+                    <h4 style="margin: 0; color: var(--dark-blue);">Seamless Booking</h4>
+                    <p style="margin: 5px 0 0; font-size: 0.9rem;">Easy online scheduling with transparent pricing and support.</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="position: sticky; top: 100px;">
+            <img src="{{ url_for('static', filename='images/about_team.jpeg') }}" 
+                 alt="Our Team" 
+                 style="width: 100%; height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+        </div>
+    </div>
+</section>
+{% endblock %}

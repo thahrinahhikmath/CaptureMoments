@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="container">
+    <h1 class="section-title">Our Photography Packages</h1>
+    <p style="text-align: center; margin-bottom: 40px;">Choose a package that fits your needs and capture your moments professionally.</p>
+
+    <div class="grid">
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/wedding_pkg.jpg') }}" alt="Wedding">
+            <h3>Wedding Photography</h3>
+            <p class="price">$1500</p>
+            <ul class="features">
+                <li>8 Hours of Coverage</li>
+                <li>Unlimited Photos</li>
+                <li>Professional Editing</li>
+                <li>Online Gallery Access</li>
+            </ul>
+            <a href="{{ url_for('booking') }}" class="btn-main">Book Wedding</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/portrait_pkg.jpg') }}" alt="Portrait">
+            <h3>Portrait Sessions</h3>
+            <p class="price">$300</p>
+            <ul class="features">
+                <li>2 Hour Session</li>
+                <li>20 Retouched Photos</li>
+                <li>2 Location Options</li>
+                <li>Outfit Changes Allowed</li>
+            </ul>
+            <a href="{{ url_for('booking') }}" class="btn-main">Book Portrait</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/commercial_pkg.jpg') }}" alt="Commercial">
+            <h3>Commercial Photography</h3>
+            <p class="price">$800</p>
+            <ul class="features">
+                <li>Product or Studio Setup</li>
+                <li>High Resolution Files</li>
+                <li>Commercial Usage Rights</li>
+                <li>Fast Turnaround Time</li>
+            </ul>
+            <a href="{{ url_for('booking') }}" class="btn-main">Book Commercial</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

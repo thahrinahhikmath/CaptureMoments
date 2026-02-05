@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="form-section">
+    <div class="form-container">
+        <h2>Book a Photographer</h2>
+        <form action="/booking" method="POST">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="text" name="phone" placeholder="Phone Number" required>
+
+            <select name="event_type" required>
+                <option value="" disabled selected>Select Event Type</option>
+                <option value="Wedding">Wedding Photography</option>
+                <option value="Portrait">Portrait Sessions</option>
+                <option value="Commercial">Commercial Photography</option>
+            </select>
+
+            <select name="photographer" required>
+                <option value="" disabled selected>Select Photographer</option>
+                <option value="Sarah Johnson">Sarah Johnson</option>
+                <option value="Mike Chen">Mike Chen</option>
+                <option value="Emma Wilson">Emma Wilson</option>
+            </select>
+
+            <div style="display: flex; gap: 10px;">
+                <input type="date" name="start_date" required title="Start Date">
+                <input type="date" name="end_date" required title="End Date">
+            </div>
+
+            <select name="package" required>
+                <option value="" disabled selected>Select Package</option>
+                <option value="Basic">Basic Package</option>
+                <option value="Standard">Standard Package</option>
+                <option value="Premium">Premium Package</option>
+            </select>
+
+            <select name="payment" required>
+                <option value="" disabled selected>Select Payment Method</option>
+                <option value="Credit Card">Credit Card</option>
+                <option value="PayPal">PayPal</option>
+                <option value="UPI">UPI</option>
+            </select>
+
+            <textarea name="notes" placeholder="Special Requests (Optional)"></textarea>
+
+            <button type="submit" class="btn-main">Book Now</button>
+        </form>
+    </div>
+</section>
+{% endblock %}
